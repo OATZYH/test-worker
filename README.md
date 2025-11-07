@@ -1,4 +1,4 @@
-## Build a single executable with PyInstaller (Windows and macOS)
+## Build a single executable with PyInstaller (Windows and macOS) update
 
 Use PyInstaller to bundle this project into a single binary named `worker_service`.
 
